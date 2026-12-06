@@ -1,16 +1,4 @@
-# YOLOv8s-Wavelet — Route 2: Learnable Frequency-Domain Wavelet Filtering
-# Stem layer (0) replaced by DWTFilterStem in training script.
-# Conv placeholder used here for correct channel tracking during YAML parsing.
-#
-# Architecture:
-#   Layer 0: DWTFilterStem (Haar DWT → 4 subbands → Conv fusion → SE attention)
-#            ↓ The training script swaps the placeholder Conv for DWTFilterStem.
-#            ↓ Both output [B, 32, H/2, W/2] → shape-compatible with downstream.
-#   Layer 1-22: Standard YOLOv8s FPN+PAN + Detect head
-#
-# Channel plan: YOLOv8s-equivalent (depth=0.33, width=0.50, max_ch=1024)
-# nc=4: ['Broken', 'Flashover damage', 'No issues', 'String']
-
+# v26: the trainer installs the db4 stem in place of the layer-0 Conv placeholder.
 nc: 4
 
 # ---- Backbone ----

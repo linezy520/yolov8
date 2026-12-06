@@ -1,7 +1,6 @@
-# 100-image stratified subset of the degraded insulator defect dataset.
-# Paths are relative to this file.
+# 45 preview images; set path to the absolute insulator_subset directory before use.
+path: .
 train: train/images
 val: valid/images
-
 nc: 4
-names: ['Broken', 'Flashover damage', 'No issues', 'String']
+names: [Broken, Flashover damage, No issues, String]

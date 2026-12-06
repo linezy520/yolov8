@@ -1,0 +1,41 @@
+{
+  "sha256": "eb59cfbbf482aed021f0f1acfa74bb3ef12e5d73da48186b27fa25b06ad077a4",
+  "training_epochs_completed": 200,
+  "parameters": 11140252,
+  "stem_parameters": 4032,
+  "initialization": "Original YAML construction; no additional COCO, v01 or v04 checkpoint loaded",
+  "input_size": 768,
+  "batch": 16,
+  "map50": 0.9397001498281937,
+  "map50_95": 0.8383880585218517,
+  "per_class": [
+    {
+      "id": 0,
+      "name": "Broken",
+      "ap50": 0.9115426767227515,
+      "ap50_95": 0.7794935174905839
+    },
+    {
+      "id": 1,
+      "name": "Flashover damage",
+      "ap50": 0.9114275651786619,
+      "ap50_95": 0.8078537898930737
+    },
+    {
+      "id": 2,
+      "name": "No issues",
+      "ap50": 0.956938321702041,
+      "ap50_95": 0.842434618470589
+    },
+    {
+      "id": 3,
+      "name": "String",
+      "ap50": 0.9788920357093206,
+      "ap50_95": 0.9237703082331604
+    }
+  ],
+  "defect_mean_ap50_95": 0.7936736536918287,
+  "ultralytics": "8.4.49",
+  "checkpoint": "v26_revalidation_best.pt",
+  "evaluation_partition": "Earlier degraded test partition (320 images), before the data-v1 replacements."
+}
