@@ -1,0 +1,7 @@
+# Set path to the extracted clean or degraded dataset directory before use.
+path: .
+train: train/images
+val: valid/images
+test: test/images
+nc: 4
+names: [Broken, Flashover damage, No issues, String]
